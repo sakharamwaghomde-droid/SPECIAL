@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dedicated To You ❤️ | Sammu</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&family=Montserrat:ital,wght@0,300;0,700;1,700&family=Playfair+Display:ital,wght@0,700;1,700&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+
+    <!-- Entry Gate -->
+    <div id="entry-gate">
+        <div class="entry-card glass reveal active">
+            <h1 class="glow-text">A Special Question... ❤️</h1>
+            <p class="proper-question" style="margin-bottom: 2rem;">Will you love me or slap me?</p>
+            <div id="sad-reaction" class="hidden"
+                style="color: #ff758f; font-weight: 700; margin-bottom: 1.5rem; font-size: 1.3rem; text-shadow: 0 0 15px rgba(255,117,143,0.5); letter-spacing: 2px;">
+                PLZ MKDU</div>
+            <div class="entry-btns">
+                <button id="love-btn" class="glow-btn ripple">Love You ❤️</button>
+                <button id="slap-btn" class="glow-btn secondary ripple">Slap You ✋</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-bar" class="hidden"></div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-glow"></div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar hidden">
+        <div class="nav-logo">For You ❤️</div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Memories</a>
+            <a href="#quality-time">Quality Time</a>
+            <a href="#reasons">Reasons</a>
+            <a href="#description">Ur's Description</a>
+            <a href="#dream">One of DREAM</a>
+            <a href="#hidden-gallery">Hidden Gallery</a>
+            <a href="#gifts">Gifts</a>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="heart-pulse"></div>
+            <p>Gathering stardust...</p>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+        <source src="song.mp4" type="audio/mp4">
+        <source src="song.wav" type="audio/wav">
+    </audio>
+    <div class="music-player hidden">
+        <div class="vinyl-container">
+            <div class="vinyl" id="vinyl"></div>
+        </div>
+        <button id="musicToggle" class="glass-btn icon-btn">
+            <i data-lucide="music"></i>
+        </button>
+    </div>
+
+    <main class="hidden">
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title reveal-text">Hey Sammu, This Website Is Just For You 💖</h1>
+                <p id="typing-subtitle" class="hero-subtitle"></p>
+
+                <!-- Hero Photo Frame -->
+                <div class="hero-photo-frame">
+                    <div class="photo-frame small">
+                        <div class="frame-inner">
+                            <img src="sammu.jpeg" alt="Sammu Spotlight">
+                        </div>
+                        <div class="frame-glow"></div>
+                    </div>
+                </div>
+
+                <button id="start-btn" class="glow-btn ripple">Discover More</button>
+            </div>
+            <div id="particles-js"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-card glass reveal">
+                    <div class="profile-img-container">
+                        <img src="sammu2.jpeg" alt="Sammu Profile" class="profile-img">
+                        <div class="img-glow"></div>
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">The One & Only</h2>
+                        <div class="shayari-container">
+                            <p class="hindi-shayari">तुम पास हो तो हर पल खास लगता है,</p>
+                            <p class="hindi-shayari">तुम्हारी बातें सुनकर दिल को सुकून मिलता है…</p>
+                            <p class="hindi-shayari">वैसे तो बहुत लोग हैं दुनिया में,</p>
+                            <p class="hindi-shayari">पर तुम जैसा कोई नहीं लगता है।</p>
+                        </div>
+                        <p class="emotional-text" style="margin-top: 2rem;">You are the person who makes every ordinary
+                            moment feel like a scene from a movie. Your presence is like a warm sun on a cold winter
+                            morning—pure, comforting, and essential.</p>
+                        <p class="emotional-text" style="margin-top: 1rem;">Thank you for being you, for your kindness,
+                            and for the beautiful soul you carry. You truly are a masterpiece in progress.</p>
+                        <div class="about-btn-container"
+                            style="margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                            <button id="about-scroll-btn" class="glow-btn ripple">See Our Magic ✨</button>
+                            <button id="unlock-memories-btn" class="glow-btn secondary ripple">Unlock Hidden Memories
+                                🔐</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Password Protection Modal -->
+                <div id="password-modal" class="hidden-overlay">
+                    <div class="glass-modal reveal">
+                        <h3>Enter Secret Key 🗝️</h3>
+                        <p>Only for Sammu's eyes...</p>
+                        <p id="password-hint" class="hint-text">Hint: Your most favourite person 😉</p>
+                        <input type="password" id="secret-key" placeholder="Enter password..." class="glass-input">
+                        <div class="modal-btns">
+                            <button id="submit-pass" class="glow-btn">Unlock</button>
+                            <button id="close-modal" class="glass-btn small">Close</button>
+                        </div>
+                        <p id="pass-error" class="error-msg hidden">Oops! Try again ❤️</p>
+                    </div>
+                </div>
+
+                <!-- Hidden Photo Album -->
+                <div id="hidden-album" class="hidden section-mini">
+                    <h2 class="section-title small">Secret Album 💎</h2>
+                    <div class="gallery-grid">
+                        <div class="gallery-item glass reveal">
+                            <div class="img-wrapper">
+                                <img src="hidden1.jpeg" alt="Hidden 1">
+                            </div>
+                            <div class="shayari-caption">
+                                <p class="hindi-shayari small">काजल का एक कतरा,</p>
+                                <p class="hindi-shayari small">और आँखों की ये गहराई,</p>
+                                <p class="hindi-shayari small">जाने कितने दिलों में,</p>
+                                <p class="hindi-shayari small">हलचल है मचाई।</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item glass reveal">
+                            <div class="img-wrapper">
+                                <img src="hidden2.jpeg" alt="Hidden 2">
+                            </div>
+                            <div class="shayari-caption">
+                                <p class="proper-question" style="font-size: 1.3rem; margin-bottom: 0;">"Crown of curls,
+                                    heart of gold;</p>
+                                <p class="proper-question" style="font-size: 1.3rem; margin-top: 0.2rem;">a story of
+                                    beauty, wild and bold"</p>
+                            </div>
+                        </div>
+                        <div class="gallery-item glass reveal">
+                            <div class="img-wrapper">
+                                <img src="hidden3.jpeg" alt="Hidden 3">
+                            </div>
+                            <div class="shayari-caption">
+                                <p style="font-size: 1rem; color: var(--text-muted);">"Just because ur taller than me
+                                    doesn't mean I'm short. I'm also taller than someone else 😊"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memories Gallery -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Your Cinematic Memories</h2>
+
+                <div class="unlock-gallery-container reveal" id="gallery-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">These memories are exclusively for you... ❤️
+                    </p>
+                    <button id="unlock-main-gallery-btn" class="glow-btn ripple">Unlock Your Gallery 🔐</button>
+                </div>
+
+                <div id="main-gallery-grid" class="gallery-grid hidden">
+                    <div class="gallery-item glass reveal">
+                        <div class="img-wrapper">
+                            <img src="family.jpeg" alt="Memory 1">
+                        </div>
+                        <p class="caption">The Golden Hour ✨</p>
+                    </div>
+                    <div class="gallery-item glass reveal">
+                        <div class="img-wrapper">
+                            <img src="sammu3.jpeg" alt="Memory 2">
+                        </div>
+                        <p class="caption">Quiet Whispers 🌙</p>
+                    </div>
+                    <div class="gallery-item glass reveal">
+                        <div class="img-wrapper">
+                            <img src="family2.jpeg" alt="Memory 3">
+                        </div>
+                        <p class="caption">Dreamy Days 🌸</p>
+                    </div>
+                    <div class="gallery-item glass reveal">
+                        <div class="img-wrapper">
+                            <img src="family3.jpeg" alt="Memory 4">
+                        </div>
+                        <p class="caption">Pure Joy 😊</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reasons Section -->
+        <section id="reasons" class="section">
+            <div class="container">
+                <h2 class="section-title">Why You're Special</h2>
+
+                <div class="unlock-reasons-container reveal" id="reasons-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">There are so many reasons, but some are
+                        secret... ❤️</p>
+                    <button id="unlock-reasons-btn" class="glow-btn ripple">Unlock the Reasons 🔐</button>
+                </div>
+
+                <div id="reasons-content" class="hidden">
+                    <div class="reasons-grid">
+                        <div class="reason-card glass reveal">
+                            <i data-lucide="sparkles" class="icon"></i>
+                            <h3>Ur curls</h3>
+                            <p>Those curls are a masterpiece, perfectly wild and beautiful, just like you.</p>
+
+                            <!-- Curls Photo Frames Grid -->
+                            <div class="curls-frames-grid"
+                                style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(-3deg); grid-column: span 1;">
+                                    <div class="frame-inner" style="height: 150px;">
+                                        <img src="sammu4.jpeg" alt="Curls 1">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(3deg); grid-column: span 1;">
+                                    <div class="frame-inner" style="height: 150px;">
+                                        <img src="sammu5.jpeg" alt="Curls 2">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(-1deg); grid-column: span 2; margin-top: 10px;">
+                                    <div class="frame-inner" style="height: 180px;">
+                                        <img src="sammu6.jpeg" alt="Curls 3">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reason-card glass reveal">
+                            <i data-lucide="smile" class="icon"></i>
+                            <h3>Ur smile</h3>
+                            <p>Your smile is the most beautiful thing I've ever seen, lighting up even the darkest days.
+                            </p>
+
+                            <!-- Smile Photo Grid -->
+                            <div class="smile-frames-grid"
+                                style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <div class="photo-frame small" style="margin: 0; transform: rotate(2deg);">
+                                    <div class="frame-inner" style="height: 120px;">
+                                        <img src="sammu7.jpeg" alt="Smile 1">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small" style="margin: 0; transform: rotate(-2deg);">
+                                    <div class="frame-inner" style="height: 120px;">
+                                        <img src="sammu8.jpeg" alt="Smile 2">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small" style="margin: 0; transform: rotate(-1deg);">
+                                    <div class="frame-inner" style="height: 120px;">
+                                        <img src="sammu9.jpeg" alt="Smile 3">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small" style="margin: 0; transform: rotate(3deg);">
+                                    <div class="frame-inner" style="height: 120px;">
+                                        <img src="sammu10.jpeg" alt="Smile 4">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reason-card glass reveal">
+                            <i data-lucide="eye" class="icon"></i>
+                            <h3>Ur eyes</h3>
+                            <p>Your eyes tell a thousand stories, sparkling with a depth that I could get lost in
+                                forever.</p>
+
+                            <!-- Eyes Photo Grid -->
+                            <div class="eyes-frames-grid"
+                                style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(-2deg); grid-column: span 1;">
+                                    <div class="frame-inner" style="height: 140px;">
+                                        <img src="eyes1.jpeg" alt="Eyes 1">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(2deg); grid-column: span 1;">
+                                    <div class="frame-inner" style="height: 140px;">
+                                        <img src="eyes3.jpeg" alt="Eyes 2">
+                                    </div>
+                                </div>
+                                <div class="photo-frame small"
+                                    style="margin: 0; transform: rotate(0deg); grid-column: span 2; margin-top: 10px;">
+                                    <div class="frame-inner" style="height: 200px;">
+                                        <img src="eyes2.jpeg" alt="Eyes 3">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Ur's Description Section -->
+        <section id="description" class="section">
+            <div class="container">
+                <h2 class="section-title">Ur's Description ✍️</h2>
+
+                <div class="unlock-description-container reveal" id="description-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">A summary of your beautiful soul is kept
+                        here... ❤️</p>
+                    <button id="unlock-description-btn" class="glow-btn ripple">Unlock Her Description 🔐</button>
+                </div>
+
+                <div id="description-content" class="hidden">
+                    <div class="description-grid reveal" style="max-width: 800px; margin: 0 auto;">
+                        <div class="description-card glass" style="padding: 3rem; text-align: center;">
+                            <h3 class="glow-text small">Who is Sammu?</h3>
+
+                            <!-- Profile Photo in Description -->
+                            <div class="photo-frame small"
+                                style="margin: 0 auto 2rem; width: 150px; height: 150px; border-radius: 50%; overflow: hidden;">
+                                <div class="frame-inner" style="height: 100%;">
+                                    <img src="sammu.jpeg" alt="Sammu Profile" style="object-fit: cover; height: 100%;">
+                                </div>
+                            </div>
+
+                            <p class="emotional-text"
+                                style="font-size: 1.3rem; line-height: 1.8; margin-bottom: 2.5rem;">
+                                "A soul made of sunshine and moonlight. Someone who finds joy in the smallest things and
+                                spreads love effortlessly.
+                                She is a blend of wild curls, a contagious smile, and a heart that understands silence
+                                as much as laughter."
+                            </p>
+                            <div class="stats-grid"
+                                style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; text-align: left;">
+                                <div class="stat-item glass-mini"
+                                    style="padding: 15px; border-radius: 10px; background: rgba(255,255,255,0.05); text-align: center; grid-column: span 2;">
+                                    <span class="stat-value"
+                                        style="font-size: 1.1rem; color: var(--white); font-weight: 600; display: block; margin-bottom: 15px;">White
+                                        as LOTUS 🪷</span>
+
+                                    <!-- Lotus Photo Grid -->
+                                    <div class="lotus-frames-grid"
+                                        style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;">
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(-2deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="white1.jpeg" alt="Lotus 1">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(1deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="white2.jpeg" alt="Lotus 2">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(-1deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="white3.jpeg" alt="Lotus 3">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="stat-item glass-mini"
+                                    style="padding: 15px; border-radius: 10px; background: rgba(255,255,255,0.05); text-align: center; grid-column: span 2;">
+                                    <span class="stat-value"
+                                        style="font-size: 1.1rem; color: var(--white); font-weight: 600; display: block; margin-bottom: 15px;">Red
+                                        as ROSE 🌹</span>
+
+                                    <!-- Red Rose Photo Grid -->
+                                    <div class="red-frames-grid"
+                                        style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;">
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(1deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="red1.jpeg" alt="Red 1">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(-2deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="red2.jpeg" alt="Red 2">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(2deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="red3.jpeg" alt="Red 3">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="stat-item glass-mini"
+                                    style="padding: 15px; border-radius: 10px; background: rgba(255,255,255,0.05); text-align: center; grid-column: span 2;">
+                                    <span class="stat-value"
+                                        style="font-size: 1.1rem; color: var(--white); font-weight: 600; display: block; margin-bottom: 15px;">Curls
+                                        as GODDESS 👑</span>
+
+                                    <!-- Goddess Curls Photo Grid -->
+                                    <div class="goddess-frames-grid"
+                                        style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;">
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(-1deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="hidden2.jpeg" alt="Goddess 1">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(2deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="sammu6.jpeg" alt="Goddess 2">
+                                            </div>
+                                        </div>
+                                        <div class="photo-frame small" style="margin: 0; transform: rotate(-2deg);">
+                                            <div class="frame-inner" style="height: 100px;">
+                                                <img src="sammu4.jpeg" alt="Goddess 3">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Our Quality Time Section -->
+        <section id="quality-time" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Quality Time ⏳</h2>
+
+                <div class="unlock-quality-container reveal" id="quality-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">The most precious moments we've shared... ❤️
+                    </p>
+                    <button id="unlock-quality-btn" class="glow-btn ripple">Unlock Our Time 🔐</button>
+                </div>
+
+                <div id="quality-content" class="hidden">
+                    <div class="quality-time-card glass reveal"
+                        style="padding: 2.5rem; text-align: center; margin-bottom: 3rem;">
+                        <p class="emotional-text" style="font-size: 1.2rem; margin-bottom: 0;">
+                            The best part of my day is the time I spend with you. Every minute feels like a lifetime of
+                            happiness, and every silence is filled with peace.
+                        </p>
+                    </div>
+
+                    <div class="quality-grid reveal"
+                        style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; max-width: 900px; margin: 0 auto;">
+                        <div class="photo-frame small"
+                            style="grid-column: span 3; margin: 0; transform: rotate(-1deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="time1.jpeg" alt="Quality Time 1">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 3; margin: 0; transform: rotate(1deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="time2.jpeg" alt="Quality Time 2">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 2; margin: 0; transform: rotate(2deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="time3.jpeg" alt="Quality Time 3">
+                            </div>
+                        </div>
+                        <div class="photo-frame small"
+                            style="grid-column: span 2; margin: 0; transform: rotate(-2deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="time4.jpeg" alt="Quality Time 4">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 2; margin: 0; transform: rotate(1deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="time5.jpeg" alt="Quality Time 5">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- One of DREAM Section -->
+        <section id="dream" class="section">
+            <div class="container">
+                <h2 class="section-title">One of DREAM 💭</h2>
+
+                <div class="unlock-dream-container reveal" id="dream-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">A dream that we share together... ❤️</p>
+                    <button id="unlock-dream-btn" class="glow-btn ripple">Unlock The Dream 🔐</button>
+                </div>
+
+                <div id="dream-content" class="hidden">
+                    <div class="dream-card-full glass reveal"
+                        style="max-width: 800px; margin: 0 auto; padding: 2rem; text-align: center;">
+                        <h3 class="glow-text small" style="margin-bottom: 2rem;">Our Shared Vision</h3>
+                        <div class="photo-frame large" style="max-width: 400px; margin: 0 auto;">
+                            <div class="frame-inner" style="height: auto;">
+                                <img src="dream1.jpeg" alt="One of Dream" style="width: 100%; border-radius: 10px;">
+                            </div>
+                        </div>
+                        <p class="emotional-text" style="margin-top: 2rem; font-size: 1.1rem;">
+                            "Do what you love; love what you do." - This is just the beginning of all the dreams we will
+                            achieve together.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hidden Gallery Section -->
+        <section id="hidden-gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Hidden Gallery 🔒</h2>
+
+                <div class="unlock-hidden-gallery-container reveal" id="hidden-gallery-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">The most private and precious memories... ❤️
+                    </p>
+                    <button id="unlock-hidden-gallery-btn" class="glow-btn ripple">Unlock The Vault 🔐</button>
+                </div>
+
+                <div id="hidden-gallery-content" class="hidden">
+                    <div class="hidden-gallery-grid reveal"
+                        style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; max-width: 900px; margin: 0 auto;">
+                        <div class="photo-frame small" style="grid-column: span 3; margin: 0; transform: rotate(1deg);">
+                            <div class="frame-inner" style="height: 250px;">
+                                <img src="hi1.jpeg" alt="Hidden 1">
+                            </div>
+                        </div>
+                        <div class="photo-frame small"
+                            style="grid-column: span 3; margin: 0; transform: rotate(-2deg);">
+                            <div class="frame-inner" style="height: 250px;">
+                                <img src="hi2.jpeg" alt="Hidden 2">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 2; margin: 0; transform: rotate(2deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="hi3.jpeg" alt="Hidden 3">
+                            </div>
+                        </div>
+                        <div class="photo-frame small"
+                            style="grid-column: span 2; margin: 0; transform: rotate(-1deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="hi4.jpeg" alt="Hidden 4">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 2; margin: 0; transform: rotate(3deg);">
+                            <div class="frame-inner" style="height: 180px;">
+                                <img src="hi5.jpeg" alt="Hidden 5">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gifts Section -->
+        <section id="gifts" class="section">
+            <div class="container">
+                <h2 class="section-title">GIFTS 🎁</h2>
+
+                <div class="unlock-gifts-container reveal" id="gifts-lock-area"
+                    style="text-align: center; margin: 3rem 0;">
+                    <p class="emotional-text" style="margin-bottom: 2rem;">Small tokens of my infinite love... ❤️</p>
+                    <button id="unlock-gifts-btn" class="glow-btn ripple">Unlock The Gifts 🔐</button>
+                </div>
+
+                <div id="gifts-content" class="hidden">
+                    <div class="gifts-grid reveal"
+                        style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; max-width: 900px; margin: 0 auto;">
+                        <div class="photo-frame small"
+                            style="grid-column: span 6; margin: 0; transform: rotate(0deg); margin-bottom: 10px;">
+                            <div class="frame-inner" style="height: 350px;">
+                                <img src="gi.jpeg" alt="Main Gift">
+                            </div>
+                            <div class="frame-caption">A token of my love...</div>
+                        </div>
+                        <div class="photo-frame small"
+                            style="grid-column: span 3; margin: 0; transform: rotate(-1deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="gi1.jpeg" alt="Gift 1">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 3; margin: 0; transform: rotate(1deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="gi2.jpeg" alt="Gift 2">
+                            </div>
+                        </div>
+                        <div class="photo-frame small" style="grid-column: span 3; margin: 0; transform: rotate(2deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="gi3.jpeg" alt="Gift 3">
+                            </div>
+                        </div>
+                        <div class="photo-frame small"
+                            style="grid-column: span 3; margin: 0; transform: rotate(-2deg);">
+                            <div class="frame-inner" style="height: 200px;">
+                                <img src="gi4.jpeg" alt="Gift 4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Final Message Section -->
+        <section id="final" class="section central">
+            <div class="final-container reveal">
+                <h2 id="final-typewriter" class="glow-text-slow"></h2>
+                <div class="heartbeat-container">
+                    <div class="heart-icon">❤️</div>
+                </div>
+                <h1 class="final-glow-text" style="font-size: 2.5rem; line-height: 1.4;">Thank u for being part of my
+                    life, love u and i hate u most sammmuuuuuuu.. ❤️</h1>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer hidden">
+        <p>Made specially for Sammu with ✨</p>
+        <div class="social-icons">
+            <i data-lucide="heart"></i>
+            <i data-lucide="star"></i>
+            <i data-lucide="moon"></i>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox hidden">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
